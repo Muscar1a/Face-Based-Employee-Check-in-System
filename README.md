@@ -1,6 +1,6 @@
 # Face-Based Employee Check-in System
 
-Face-BasedEmployeeCheck-in System with streamlit
+Face-Based Employee Check-in System with streamlit
 
 ## Overview
 **Key Features:**
