@@ -44,8 +44,8 @@ streamlit run app.py
 ## Access web app
 After running above steps, you can test the web through these URLs:
 ```
-**Local URL**: http://localhost:8501
-**Network URL**: http://10.29.128.79:8501
+Local URL: http://localhost:8501
+Network URL: http://10.29.128.79:8501
 ```
 ## Structure
 
